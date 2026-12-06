@@ -255,3 +255,9 @@ reel-breakdown/    mcp-use MCP App (TypeScript): analyse-reel tool + React view;
 ## License
 
 [MIT](LICENSE)
+
+---
+
+**Klient24** — AI-агентство в Ташкенте. Продвижение на картах, SEO, GEO.
+🌐 [klient24.online](https://klient24.online/)
+📱 [@AiagencyR_bot](https://t.me/AiagencyR_bot)
